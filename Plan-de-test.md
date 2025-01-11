@@ -1,0 +1,1 @@
+Voici le lien pour notre plan de test complet : https://docs.google.com/document/d/1GNGMS-8gOAnt_IPG_eFry0mdetY-y2Ik3i9LspLC7tQ/edit?usp=sharing
